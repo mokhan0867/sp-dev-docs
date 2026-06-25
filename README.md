@@ -1,6 +1,6 @@
 # Welcome to the SharePoint Developer Documentation! 
 
-This is a locationf or all SharePoint extensibility and developer topics, including following:
+This is a location for all SharePoint extensibility and developer topics, including following:
 
 * [SharePoint Framework](https://aka.ms/spfx)
 * [SharePoint Embedded](https://aka.ms/spe)
